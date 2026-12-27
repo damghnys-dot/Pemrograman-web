@@ -2,6 +2,5 @@
 
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::view('/', 'flipplay');
+Route::view('/{path}', 'flipplay')->where('path', '^(?!api).*$');
